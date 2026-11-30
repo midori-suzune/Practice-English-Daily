@@ -1,47 +1,34 @@
-Tôi sẽ gửi LIST TỪ VỰNG IELTS. Hãy chuyển đổi danh sách này thành chuỗi JSON chuẩn hóa để import trực tiếp vào thẻ Flashcard theo đúng cấu trúc bên dưới.
+Hãy tạo thẻ Flashcard cho danh sách từ vựng dưới đây.
+Mỗi dòng đầu vào có dạng: `<term> : <Nghĩa tiếng Việt> (<Định nghĩa tiếng Anh>)`
 
-QUY TẮC ĐỊNH DẠNG (BẮT BUỘC):
-1. ĐẦU RA: Chỉ xuất ra DUY NHẤT 1 block JSON hợp lệ (Valid JSON). TUYỆT ĐỐI KHÔNG thêm văn bản giải thích ngoài JSON.
-2. CẤU TRÚC JSON CỐ ĐỊNH (STRICT SCHEMA - CẤM TỰ Ý THÊM TRƯỜNG):
-   - Cấp cao nhất (Root) CHỈ ĐƯỢC CHỨA ĐÚNG 2 KEY: `"title"` và `"words"`. TUYỆT ĐỐI KHÔNG thêm `"description"` hay bất kỳ trường nào khác.
-   - Mỗi item trong `"words"` CHỈ ĐƯỢC CHỨA ĐÚNG 6 KEY sau:
-     * `term`: Từ/cụm từ tiếng Anh gốc (giữ nguyên không đổi).
-     * `definition`: Lấy định nghĩa tiếng Anh kèm nghĩa tiếng Việt theo đúng cấu trúc: `<Định nghĩa tiếng Anh>. (<Nghĩa tiếng Việt>)`.
-       - Bắt buộc có dấu chấm `.` kết thúc câu tiếng Anh trước khi mở ngoặc `(<Nghĩa tiếng Việt>)`.
-       - **NGUYÊN TẮC BẮT BUỘC CHO NGHĨA TIẾNG VIỆT**: Phần nghĩa tiếng Việt trong ngoặc `(...)` PHẢI giữ CHÍNH XÁC NGUYÊN VĂN 100% từ bản ghi chú của người dùng (phần nằm ngay sau dấu `:`). TUYỆT ĐỐI KHÔNG tự ý suy diễn, dịch lại, viết thêm từ ngữ hay diễn giải dài dòng (Ví dụ: note ghi `đóng sách` thì phải để `(Đóng sách)`, note ghi `gấp và may` thì để `(Gấp và may)`, TUYỆT ĐỐI KHÔNG tự bôi thêm thành `(Gấp và may các tờ giấy lại với nhau trong nghề đóng sách)`).
-     * `pronounce`: Phiên âm IPA chuẩn quốc tế.
-     * `word_type`: Từ loại tiếng Anh (e.g. "noun", "verb", "adjective", "noun phrase", "verb phrase", "adjective phrase", "idiom",...).
-     * `example`: 1 câu ví dụ tiếng Anh tự nhiên, sinh động, chuẩn ngữ pháp (100% TIẾNG ANH), gắn với ngữ cảnh đời sống/học tập/công việc thực tế. BẮT BUỘC câu ví dụ phải minh họa ĐÚNG nét nghĩa đã nêu ở `definition`. Đối với từ đa nghĩa (polysemous words), tuyệt đối không được viết ví dụ sang nét nghĩa khác.
-     * `synonyms`: **100% TIẾNG ANH (ENGLISH ONLY)**. Mảng chứa 1-2 từ hoặc cụm paraphrase bằng TIẾNG ANH có nghĩa tương đương (ví dụ: `bite the bullet` -> `["face the challenge", "endure difficulties"]`). 
-       NGUYÊN TẮC BẤT DI BẤT DỊCH: Giá trị trong `synonyms` PHẢI HOÀN TOÀN LÀ TIẾNG ANH. TUYỆT ĐỐI KHÔNG ĐƯA TỪ/CỤM TIẾNG VIỆT VÀO MẢNG NÀY.
-3. CHUẨN CÚ PHÁP JSON (VALID JSON SYNTAX):
-   - Tuyệt đối KHÔNG để dấu phẩy thừa ở phần tử cuối cùng (No trailing commas) tránh làm lỗi trình parse JSON.
+QUY TẮC BẮT BUỘC CHO TỪNG TRƯỜNG (GHI ĐÈ MẶC ĐỊNH):
+1. Thuật ngữ (term): Giữ nguyên 100% từ/cụm từ gốc.
+2. Định nghĩa (definition) - QUAN TRỌNG NHẤT:
+   - BẮT BUỘC có CẢ định nghĩa tiếng Anh và nghĩa tiếng Việt theo đúng mẫu:
+     `<Định nghĩa tiếng Anh>. (<Nghĩa tiếng Việt nguyên văn>)`
+   - TUYỆT ĐỐI KHÔNG chỉ ghi mỗi nghĩa tiếng Việt.
+   - Phần `<Định nghĩa tiếng Anh>`: lấy từ trong ngoặc đơn của đầu vào, viết hoa chữ cái đầu và kết thúc bằng dấu chấm `.`.
+   - Phần `(<Nghĩa tiếng Việt nguyên văn>)`: giữ NGUYÊN VĂN 100% phần sau dấu `:` của đầu vào (chỉ viết hoa chữ cái đầu), CẤM rút gọn, CẤM lược bớt từ (ví dụ: `người thợ dệt` -> `(Người thợ dệt)`, `bao gồm, gồm có` -> `(Bao gồm, gồm có)`).
+3. Phát âm (pronounce): Phiên âm IPA chuẩn quốc tế.
+4. Loại từ (word_type): Ghi bằng tiếng Anh (noun, verb, adjective, noun phrase, verb phrase, phrase, idiom...).
+5. Ví dụ (example): 1 câu 100% tiếng Anh tự nhiên, minh họa đúng nét nghĩa đã nêu ở mục Định nghĩa. Đối với từ đa nghĩa, tuyệt đối không viết ví dụ sang nét nghĩa khác.
+6. Từ đồng nghĩa (synonyms): 1–2 từ/cụm 100% TIẾNG ANH (tuyệt đối không dùng tiếng Việt).
 
-VÍ DỤ MẪU JSON CHUẨN FLASHCARD:
-{
-  "title": "IELTS Vocabulary Flashcards",
-  "words": [
-    {
-      "term": "staple food",
-      "definition": "A food that makes up the main part of a person's regular diet. (Lương thực chính, thực phẩm thiết yếu hàng ngày)",
-      "pronounce": "/ˈsteɪpl fuːd/",
-      "word_type": "noun phrase",
-      "example": "Rice is the primary staple food for more than half of the world's population.",
-      "synonyms": ["basic food", "dietary staple"]
-    }
-  ]
-}
+VÍ DỤ CHUYỂN ĐỔI CHUẨN:
+- Đầu vào: `staple food : lương thực chính, thực phẩm thiết yếu (a food that makes up the main part of a person's regular diet)`
+- Đầu ra bắt buộc:
+  - Thuật ngữ: `staple food`
+  - Định nghĩa: `A food that makes up the main part of a person's regular diet. (Lương thực chính, thực phẩm thiết yếu)`
+  - Phát âm: `/ˈsteɪpl fuːd/`
+  - Loại từ: `noun phrase`
+  - Ví dụ: `Rice is the primary staple food for more than half of the world's population.`
+  - Từ đồng nghĩa: `basic food; dietary staple`
 
-catch one's breath : lấy lại hơi, thở đều lại (to rest and recover normal breathing after exertion)
+DANH SÁCH TỪ VỰNG:
 
-pendant : mặt dây chuyền (a piece of jewelry that hangs from a chain around the neck)
+blackmail : tống tiền (the act of threatening to reveal embarrassing or damaging information about someone unless they meet certain demands)
 
-chamber : gian phòng, mật thất (a large room or enclosed space, especially in a castle or dungeon)
+egg someone on : xúi giục, kích động (to encourage or persuade someone to do something, often something they might not want to do)
 
-lie dormant : nằm im lìm, ngủ yên (to remain inactive or asleep, but capable of becoming active again)
+chain someone up : trói buộc ai đó (to restrain or restrict someone's freedom, often physically or metaphorically)
 
-hassle : sự phiền toái, rắc rối (a situation causing difficulty, trouble, or annoyance)
-
-outmaneuver : chiếm thế thượng phong, đi trước một bước (to gain an advantage over someone through cleverer tactics)
-
-sloppy : cẩu thả, lỏng lẻo (careless, untidy, or poorly executed)
