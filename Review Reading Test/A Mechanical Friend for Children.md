@@ -1,3 +1,12 @@
-
-
-
+- elusive : khó nắm bắt, khó đạt được (difficult to catch or achieve)
+- humanoid : có hình dáng giống người (resembling a human in appearance)
+- preconceived notion : quan niệm có sẵn (an idea formed before knowing enough about something)
+- it is possible for someone to do something : ai đó có thể làm gì (someone can do something)
+- giggle : cười khúc khích (to laugh in short, light bursts)
+- videotape : quay video (to record something on video)
+- a repertory of behaviors : tập hợp các hành vi có thể thực hiện (a range of behaviors someone or something can display)
+- progressively : dần dần, từng bước (gradually over time)
+- social cue : tín hiệu xã hội (a sign of someone's feelings or intentions)
+- endow : ban cho, trao cho (to give someone a quality or ability)
+- affection : sự yêu mến (a feeling of fondness or care)
+- a propensity to do something : xu hướng làm gì đó (a natural tendency to do something)
