@@ -23,42 +23,25 @@ VÍ DỤ CHUYỂN ĐỔI CHUẨN:
   - Loại từ: `noun phrase`
   - Ví dụ: `Rice is the primary staple food for more than half of the world's population.`
   - Từ đồng nghĩa: `basic food; dietary staple`
-
+    
 DANH SÁCH TỪ VỰNG:
 
-mug : cốc có quai (a cup with a handle)
+- take some home : mang một ít về nhà (to take some of something home with you)
+- get carried away : bị cảm xúc cuốn đi, làm gì đó quá đà (to lose self-control because of strong emotions)
+- end up + V-ing : cuối cùng lại làm gì đó (to do something in the end, often unexpectedly)
+- take someone up on something : nhận lời đề nghị của ai đó (to accept someone's offer)
+- nominate : đề cử, tiến cử (to formally suggest someone for a position or award)
+- nuisance : người hoặc điều gây phiền toái (someone or something that causes annoyance)
+- get out : bị lộ, lan truyền ra ngoài (to become publicly known)
+- fallout : hậu quả tiêu cực, hệ lụy (the negative consequences of an event)
+- absurd setup : tình huống vô lý (a ridiculous situation)
+- atrocious act : hành vi tàn ác, hết sức tồi tệ (an extremely cruel or bad act)
+- pull the strings : đứng sau giật dây, thao túng (to secretly control people or events)
+- torment : hành hạ, giày vò (to cause someone great physical or mental suffering)
+- resent : oán giận, bất bình (to feel angry or bitter about something unfair)
+- through rain and wind : bất kể mưa gió (despite the rain and wind)
+- be unbecoming of someone : không xứng với tư cách hoặc địa vị của ai đó (to be inappropriate for someone of a particular character or status)
+- suspension bridge : cầu treo (a bridge with a deck suspended from cables)
 
-fess up : thú nhận lỗi của mình (to admit doing something wrong)
 
-be busted : bị bắt quả tang (to be caught doing something wrong)
-
-blend : pha trộn (to mix things together)
-
-come and go : lúc có lúc không (to appear and disappear repeatedly)
-
-unbearable : không thể chịu nổi (too unpleasant to endure)
-
-frame of mind : tâm trạng, trạng thái tinh thần (a mental or emotional state)
-
-be mentally tortured : bị tra tấn tinh thần (to be subjected to extreme mental suffering)
-
-edgy humor : kiểu hài hước táo bạo, dễ gây tranh cãi (humor that pushes social boundaries)
-
-detriment : sự tổn hại (harm or damage)
-
-egotistical : tự cao tự đại (thinking too highly of oneself)
-
-pompous : ra vẻ ta đây (acting overly important or dignified)
-
-baffling : khó hiểu, gây bối rối (very hard to understand)
-
-patch : bản vá phần mềm (a software update that fixes problems)
-
-vandalism : hành vi cố ý phá hoại tài sản (deliberate damage to property)
-
-get ratioed : bị phản đối áp đảo trên mạng xã hội (to get fewer likes than a reply criticizing your post)
-
-take a stance on something : thể hiện lập trường về một vấn đề (to adopt a position on an issue)
-
-obtuse : chậm hiểu (slow to understand)
 
